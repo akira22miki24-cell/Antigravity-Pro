@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm">
+  <defs>
+    <style>
+      .bg { fill: #FDFEFE; }
+      .primary { fill: #21618C; }
+      .accent { fill: #E67E22; }
+      .text-dark { font-family: 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; fill: #1C2833; font-weight: bold; }
+      .text-light { font-family: 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; fill: #FFFFFF; font-weight: bold; }
+      .price { font-size: 28px; fill: #E67E22; font-weight: bold; font-family: 'Meiryo', sans-serif; }
+      .logo { font-family: 'Arial Rounded MT Bold', 'Helvetica', sans-serif; font-size: 26px; font-weight: 800; fill: #21618C; letter-spacing: 1px; }
+    </style>
+  </defs>
+  <!-- Background -->
+  <rect width="210" height="297" class="bg" />
+  
+  <text x="105" y="35" text-anchor="middle" class="primary" font-family="'Meiryo', sans-serif" font-weight="bold" font-size="12">作って終わりではありません！</text>
+  <text x="105" y="55" text-anchor="middle" class="text-dark" font-size="16">成果を出し続けるサイトを育てます</text>
+
+  <!-- Special Offer Bubble -->
+  <path d="M40,90 Q40,70 105,70 Q170,70 170,90 L170,120 Q170,140 105,140 Q40,140 40,120 Z" fill="#EBF4FA" stroke="#21618C" stroke-width="2" />
+  <text x="105" y="93" text-anchor="middle" class="text-dark" font-size="10">新規制作・リニューアル応援価格</text>
+  <text x="105" y="115" text-anchor="middle" class="price">制作費 100,000円〜</text>
+  <text x="105" y="130" text-anchor="middle" class="text-dark" font-size="7">※チラシをご覧いただいた方のみの特価です</text>
+
+  <!-- 4 Pillars of service -->
+  <!-- Top Left -->
+  <circle cx="55" cy="180" r="15" fill="#21618C" />
+  <text x="55" y="184" text-anchor="middle" class="text-light" font-size="8">📱</text>
+  <text x="55" y="205" text-anchor="middle" class="text-dark" font-size="8">スマホ対応</text>
+  
+  <!-- Top Right -->
+  <circle cx="155" cy="180" r="15" fill="#21618C" />
+  <text x="155" y="184" text-anchor="middle" class="text-light" font-size="8">✍️</text>
+  <text x="155" y="205" text-anchor="middle" class="text-dark" font-size="8">お知らせ更新</text>
+
+  <!-- Bottom Left -->
+  <circle cx="55" cy="230" r="15" fill="#21618C" />
+  <text x="55" y="234" text-anchor="middle" class="text-light" font-size="8">🔍</text>
+  <text x="55" y="255" text-anchor="middle" class="text-dark" font-size="8">基本SEO対策</text>
+
+  <!-- Bottom Right -->
+  <circle cx="155" cy="230" r="15" fill="#21618C" />
+  <text x="155" y="234" text-anchor="middle" class="text-light" font-size="8">✉️</text>
+  <text x="155" y="255" text-anchor="middle" class="text-dark" font-size="8">問合せフォーム</text>
+
+  <!-- Footer -->
+  <rect x="0" y="270" width="210" height="27" fill="#EBF4FA" />
+  <text x="20" y="289" class="logo">G-works</text>
+  <text x="180" y="288" text-anchor="end" class="text-dark" font-size="7">代表・後藤 敦</text>
+</svg>

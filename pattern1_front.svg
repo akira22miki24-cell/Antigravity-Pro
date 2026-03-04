@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm">
+  <defs>
+    <style>
+      .bg { fill: #FFFFFF; }
+      .primary { fill: #0B2447; }
+      .secondary { fill: #19376D; }
+      .accent { fill: #F4D160; }
+      .text-dark { font-family: 'Meiryo', sans-serif; fill: #333333; font-weight: bold; }
+      .text-light { font-family: 'Meiryo', sans-serif; fill: #FFFFFF; font-weight: bold; }
+      .logo { font-family: 'Times New Roman', serif; font-size: 24px; font-weight: bold; fill: #0B2447; letter-spacing: 3px; }
+    </style>
+  </defs>
+  <!-- Background -->
+  <rect width="210" height="297" class="bg" />
+  
+  <!-- Header -->
+  <rect width="210" height="70" class="primary" />
+  <text x="105" y="30" text-anchor="middle" class="text-light" font-size="10">中小企業・個人事業主の皆様へ</text>
+  <text x="105" y="50" text-anchor="middle" class="text-light" font-size="16">もう、Webサイトの管理で悩まない。</text>
+
+  <!-- Pricing Box -->
+  <rect x="20" y="90" width="170" height="50" rx="4" class="secondary" />
+  <text x="105" y="110" text-anchor="middle" class="text-light" font-size="9">あなたの会社の「専属Web担当者」が</text>
+  <text x="105" y="130" text-anchor="middle" class="accent" font-size="24" font-family="'Meiryo', sans-serif" font-weight="bold">月額 10,000円</text>
+
+  <!-- Pain points -->
+  <text x="105" y="170" text-anchor="middle" class="text-dark" font-size="10">✔ 制作会社と連絡が取れない…</text>
+  <text x="105" y="190" text-anchor="middle" class="text-dark" font-size="10">✔ 毎月の管理費が高すぎる…</text>
+  <text x="105" y="210" text-anchor="middle" class="text-dark" font-size="10">✔ セキュリティ警告が出たままになっている…</text>
+
+  <!-- CTA -->
+  <rect x="30" y="235" width="150" height="30" fill="#F4D160" />
+  <text x="105" y="255" text-anchor="middle" class="text-dark" font-size="12">今なら「無料Web健康診断」実施中！</text>
+
+  <!-- Footer Logo & Info -->
+  <path d="M0,277 L210,277" stroke="#0B2447" stroke-width="1" />
+  <text x="20" y="290" class="logo">G-works</text>
+  <text x="180" y="286" text-anchor="end" class="text-dark" font-size="6">代表・後藤 敦</text>
+  <text x="180" y="293" text-anchor="end" class="text-dark" font-size="5">地域密着サポート・Web制作保守</text>
+</svg>

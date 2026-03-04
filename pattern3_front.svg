@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm">
+  <defs>
+    <style>
+      .bg { fill: #FFFFFF; }
+      .primary { stroke: #051A36; fill: none; stroke-width: 1; }
+      .solid-primary { fill: #051A36; }
+      .text-dark { font-family: 'Yu Mincho', 'Hiragino Mincho ProN', 'MS PMincho', serif; fill: #051A36; font-weight: normal; }
+      .text-sans { font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; fill: #051A36; font-weight: 300; }
+      .price { font-size: 32px; fill: #051A36; font-family: 'Helvetica Neue', 'Arial', sans-serif; font-weight: bold; letter-spacing: 1px; }
+      .logo { font-family: 'Futura', 'Century Gothic', sans-serif; font-size: 28px; font-weight: 300; fill: #051A36; letter-spacing: 5px; }
+    </style>
+  </defs>
+  <!-- Background & Grid lines for modern look -->
+  <rect width="210" height="297" class="bg" />
+  <rect x="10" y="10" width="190" height="277" class="primary" />
+  <line x1="10" y1="148" x2="200" y2="148" class="primary" />
+
+  <!-- Typography Header -->
+  <text x="105" y="55" text-anchor="middle" class="text-dark" font-size="14" letter-spacing="2">もう、Webサイトの管理で悩まない。</text>
+  
+  <text x="105" y="80" text-anchor="middle" class="text-sans" font-size="8" letter-spacing="1">YOUR DEDICATED WEB MANAGER</text>
+  
+  <!-- Price Layout -->
+  <text x="105" y="115" text-anchor="middle" class="price">10,000 JPY / MONTH</text>
+  <text x="105" y="130" text-anchor="middle" class="text-dark" font-size="10">専属Web担当者が月額10,000円で付きます</text>
+
+  <!-- Features below line -->
+  <text x="50" y="180" class="text-dark" font-size="9">■ 制作会社と連絡がとれない</text>
+  <text x="50" y="200" class="text-dark" font-size="9">■ 毎月の管理費が高すぎる</text>
+  <text x="50" y="220" class="text-dark" font-size="9">■ セキュリティ警告が出ている</text>
+
+  <rect x="40" y="240" width="130" height="20" class="solid-primary" />
+  <text x="105" y="254" text-anchor="middle" fill="#FFF" font-family="'Yu Mincho', serif" font-size="8" letter-spacing="1">無料Web健康診断 実施中</text>
+
+  <!-- Minimal Footer -->
+  <text x="20" y="275" class="logo">G-works</text>
+  <text x="190" y="270" text-anchor="end" class="text-dark" font-size="6">代表・後藤 敦</text>
+  <text x="190" y="278" text-anchor="end" class="text-sans" font-size="5">Goto Atsushi | Web Design &amp; Maintenance</text>
+</svg>
